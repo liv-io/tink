@@ -1,7 +1,7 @@
 FROM docker.io/debian:stable-slim AS build
 
-ARG GO_CHECKSUM="${GO_CHECKSUM:-65efbc80fdc1fa2cd2631cad5b481777a68e8725f34e89f50fc6ac714e379b40}"
-ARG GO_VERSION="${GO_VERSION:-1.27.3}"
+ARG GO_CHECKSUM="${GO_CHECKSUM:-7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840}"
+ARG GO_VERSION="${GO_VERSION:-1.27.4}"
 
 ENV TZ="UTC"
 RUN ln -snf /usr/share/zoneinfo/${TZ} /etc/localtime && \
