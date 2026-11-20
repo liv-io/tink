@@ -10,6 +10,12 @@ The headers are:
 - enhancements
 - features
 
+## 0.1.12 (2026-11-20)
+
+### Bugs
+
+- Update Echo from v5.4.6 to v5.4.7
+
 ## 0.1.11 (2026-11-16)
 
 ### Enhancements
